@@ -1,12 +1,5 @@
 <!-- GitHub Profile README — AnanyaSanjivMishra -->
 
-<div align="center">
-
-```
-// initializing profile.md — AnanyaSanjivMishra
-```
-
-</div>
 
 ---
 
